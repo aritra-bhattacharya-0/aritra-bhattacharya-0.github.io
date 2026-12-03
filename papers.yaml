@@ -1,0 +1,112 @@
+# ============================================================================
+#  PUBLICATIONS — single source of truth for the website AND the CV
+#
+#  You almost never need to edit this file by hand:
+#
+#    Add a new preprint (title/authors/date are fetched from arXiv for you):
+#        python pubtool.py add https://arxiv.org/abs/2407.14652
+#
+#    Mark a paper as published:
+#        python pubtool.py publish 2407.14652 \
+#            --venue "Journal Name" --volume "12 (2027) 345-367" \
+#            --pub-date 2027-03 --link "https://doi.org/..."
+#
+#  You can also edit this file directly on github.com (the GitHub Action
+#  rebuilds the website and CV automatically on every push).
+#
+#  Fields: id, title, authors (full list, own name exactly as in own_name),
+#  date (arXiv date, used for sorting), status (published/preprint),
+#  venue, volume, pub_date (YYYY or YYYY-MM, ordering), link, note.
+# ============================================================================
+own_name: "Aritra Bhattacharya"
+
+papers:
+  - id: "2412.00116"
+    title: "$q$-Whittaker polynomials: bases, branching and direct limits"
+    authors: ["Aritra Bhattacharya", "T V Ratheesh", "Sankaran Viswanath"]
+    date: "2024-11-28"
+    status: published
+    venue: "European Journal of Combinatorics"
+    volume: "138 (December 2026)"
+    pub_date: "2026-12"
+    link: "https://www.sciencedirect.com/science/article/pii/S0195669826000909"
+    doi: "10.1016/j.ejc.2026.104422"
+
+  - id: "2507.00766"
+    title: "A tableaux formula for $q$-rook numbers"
+    authors: ["Tirtharaj Basu", "Aritra Bhattacharya"]
+    date: "2025-07-01"
+    status: published
+    venue: "Algebraic Combinatorics"
+    volume: "9 (2026), no. 1"
+    pub_date: "2026"
+    link: "https://alco.centre-mersenne.org/articles/10.5802/alco.466/"
+    doi: "10.5802/alco.466"
+
+  - id: "2412.09929"
+    title: "Equating Inv-Quinv formulas for the $q$-Whittaker and modified Hall-Littlewood functions"
+    authors: ["Aritra Bhattacharya"]
+    date: "2024-12-13"
+    status: published
+    venue: "The Electronic Journal of Combinatorics"
+    volume: "32 (2025), no. 4"
+    pub_date: "2025"
+    link: "https://www.combinatorics.org/ojs/index.php/eljc/article/view/v32i4p34"
+    doi: "10.37236/13676"
+
+  - id: "2311.07904"
+    title: "Monomial expansions for $q$-Whittaker and modified Hall-Littlewood polynomials"
+    authors: ["Aritra Bhattacharya", "T V Ratheesh", "Sankaran Viswanath"]
+    date: "2023-11-14"
+    status: published
+    venue: "Séminaire Lotharingien de Combinatoire"
+    volume: "91B.61"
+    pub_date: "2024"
+    link: "https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2024/61.html"
+    note: "FPSAC 2024 extended abstract"
+
+  - id: "2310.10846"
+    title: "Clebsch-Gordan coefficients for Macdonald polynomials"
+    authors: ["Aritra Bhattacharya", "Arun Ram"]
+    date: "2023-10-16"
+    status: published
+    venue: "Algebras and Representation Theory"
+    volume: "27 (2024)"
+    pub_date: "2024"
+    link: "https://link.springer.com/article/10.1007/s10468-024-10303-8"
+    doi: "10.1007/s10468-024-10303-8"
+
+  - id: "2205.11802"
+    title: "Haglund's positivity conjecture for multiplicity one pairs"
+    authors: ["Aritra Bhattacharya"]
+    date: "2022-05-24"
+    status: published
+    venue: "Séminaire Lotharingien de Combinatoire"
+    volume: "87B"
+    pub_date: "2023"
+    link: "https://www.mat.univie.ac.at/~slc/wpapers/s87bhatt.html"
+
+  - id: "2612.00326"
+    title: "Recursive statistics for the monomial expansions of $q$-Whittaker and Hall--Littlewood functions"
+    authors: ["Tirtharaj Basu", "Aritra Bhattacharya"]
+    date: "2026-11-30"
+    status: preprint
+
+  - id: "2610.41155"
+    title: "Changing parameters in Hall-Littlewood functions"
+    authors: ["Aritra Bhattacharya", "Ziyi Dai", "Qilin Hou", "Edward Tong"]
+    date: "2026-10-30"
+    status: preprint
+
+  - id: "2602.19508"
+    title: "On factorization of matrix of Kazhdan-Lusztig polynomials"
+    authors: ["Aritra Bhattacharya", "Ashish Mishra", "Shraddha Srivastava"]
+    date: "2026-02-23"
+    status: preprint
+
+  - id: "2407.14652"
+    title: "The monomial expansion formula for Hall-Littlewood $P$-polynomials"
+    authors: ["Aritra Bhattacharya"]
+    date: "2024-07-19"
+    status: preprint
+
