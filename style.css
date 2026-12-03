@@ -1,0 +1,292 @@
+/* ==========================================================================
+   Aritra Bhattacharya — personal academic site
+   Refined classic academic: serif body, navy headings, warm paper background
+   ========================================================================== */
+
+:root {
+    --paper:       #fbfaf7;
+    --surface:     #ffffff;
+    --ink:         #26313d;
+    --ink-soft:    #55616e;
+    --ink-faint:   #8a94a0;
+    --navy:        #16304e;
+    --navy-bright: #1d4e89;
+    --link:        #1d4e89;
+    --link-hover:  #122f54;
+    --rule:        #ddd6c9;
+    --rule-strong: #c8bfa9;
+    --gold:        #a3854f;
+    --sans: 'Inter', 'Helvetica Neue', system-ui, sans-serif;
+    --serif: 'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--serif);
+    font-size: 1.075rem;
+    line-height: 1.72;
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ---------------------------------------------------------------- layout */
+.page {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 1.4rem;
+}
+
+/* ---------------------------------------------------------------- header */
+header.site-header {
+    border-bottom: 1px solid var(--rule-strong);
+    margin-bottom: 2.6rem;
+}
+.site-header .page {
+    padding-top: 2.8rem;
+}
+.site-name {
+    font-size: 2.45rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--navy);
+    line-height: 1.15;
+}
+.site-tagline {
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-top: 0.45rem;
+}
+
+/* ------------------------------------------------------------------- nav */
+nav.site-nav {
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    margin-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.6rem;
+}
+nav.site-nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    padding: 0.55rem 0 0.7rem;
+    border-bottom: 2px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+}
+nav.site-nav a:hover { color: var(--navy); }
+nav.site-nav a.active {
+    color: var(--navy);
+    border-bottom-color: var(--gold);
+    font-weight: 500;
+}
+nav.site-nav a.nav-cv {
+    margin-left: auto;
+    color: var(--navy);
+    font-weight: 500;
+}
+nav.site-nav a.nav-cv::before {
+    content: "\2193";
+    margin-right: 0.35em;
+    color: var(--gold);
+}
+
+/* --------------------------------------------------------------- content */
+main { padding-bottom: 1rem; }
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--navy);
+    margin: 2.9rem 0 1.2rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--rule);
+}
+h2:first-child { margin-top: 0.4rem; }
+
+p { margin-bottom: 1.05rem; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+
+em, i { font-style: italic; }
+
+/* contact strip on the home page */
+.contact-strip {
+    font-family: var(--sans);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+    padding: 0.85rem 0;
+    margin: 1.6rem 0 2rem;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+}
+.contact-strip a { white-space: nowrap; }
+
+/* ------------------------------------------------------------ about page */
+.about { line-height: 1.6; }
+.about p { margin-bottom: 1rem; }
+.about p:last-child { margin-bottom: 0; }
+.about p + p { margin-top: 0.4rem; }
+.position-line .place { font-style: italic; }
+
+/* ---------------------------------------------------------- publications */
+.pub-subhead {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 2rem 0 0.9rem;
+}
+.pub-list { list-style: none; counter-reset: pub; }
+.pub-list li {
+    counter-increment: pub;
+    position: relative;
+    padding-left: 2.4rem;
+    margin-bottom: 1.5rem;
+}
+.pub-list li::before {
+    content: counter(pub) ".";
+    position: absolute;
+    left: 0;
+    top: 0.1rem;
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--gold);
+}
+.pub-title { font-weight: 600; color: var(--navy); }
+.pub-title a { color: inherit; }
+.pub-title a:hover { color: var(--navy-bright); }
+.pub-title .arx { font-family: var(--sans); font-weight: 400; font-size: 0.8rem; color: var(--ink-faint); }
+.pub-authors {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    margin-top: 0.15rem;
+}
+.pub-venue {
+    font-size: 0.95rem;
+    margin-top: 0.15rem;
+}
+.pub-venue .venue-name { font-style: italic; }
+.pub-venue .pub-note {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    color: var(--gold);
+    letter-spacing: 0.04em;
+}
+.pub-badge {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.08rem 0.45rem;
+    border-radius: 3px;
+    vertical-align: 0.12em;
+    margin-left: 0.4rem;
+}
+.pub-badge.published { background: #eef3ec; color: #3d6b3a; }
+.pub-badge.preprint  { background: #f3efe4; color: #8a6d3b; }
+
+/* ----------------------------------------------------------------- talks */
+.talk-year {
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 2rem 0 0.7rem;
+}
+.talk-list { list-style: none; }
+.talk-list li {
+    display: flex;
+    gap: 1.4rem;
+    padding: 0.55rem 0;
+    border-bottom: 1px dotted var(--rule);
+}
+.talk-list li:last-child { border-bottom: none; }
+.talk-date {
+    flex: 0 0 7.5rem;
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    color: var(--ink-faint);
+    padding-top: 0.25rem;
+}
+.talk-body { flex: 1; }
+.talk-title { font-weight: 600; color: var(--navy); }
+.talk-venue { color: var(--ink-soft); font-size: 0.95rem; }
+.talk-links { font-family: var(--sans); font-size: 0.8rem; }
+.talk-links::before { content: "["; color: var(--ink-faint); }
+.talk-links::after  { content: "]"; color: var(--ink-faint); }
+.talk-links a { margin: 0 0.15rem; }
+
+.kind-tag {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+/* simple dated lists (teaching, conferences) */
+.item-list { list-style: none; }
+.item-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dotted var(--rule);
+}
+.item-list li:last-child { border-bottom: none; }
+.item-list .when {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+    margin-right: 0.5rem;
+}
+
+/* ---------------------------------------------------------------- footer */
+footer.site-footer {
+    margin-top: 4rem;
+    border-top: 1px solid var(--rule-strong);
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    color: var(--ink-faint);
+}
+footer.site-footer .page {
+    padding-top: 1.3rem;
+    padding-bottom: 2.4rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.5rem;
+    justify-content: space-between;
+}
+footer.site-footer a { color: var(--ink-soft); }
+
+/* ----------------------------------------------------------- back links */
+.back-home {
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    margin-top: 2.5rem;
+}
+
+/* ------------------------------------------------------------ responsive */
+@media (max-width: 620px) {
+    body { font-size: 1rem; }
+    .site-name { font-size: 1.9rem; }
+    nav.site-nav a.nav-cv { margin-left: 0; }
+    .talk-list li { flex-direction: column; gap: 0.1rem; }
+    .talk-date { flex-basis: auto; padding-top: 0; }
+}
